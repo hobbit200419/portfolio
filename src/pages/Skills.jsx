@@ -9,10 +9,10 @@ const frontendSkills = [
 ];
 
 const backendSkills = [
-  "JavaScript（Node.js、Express）",
+  "Python", "PHP",
 ];
 
-const programmingLanguages = [ "C", "C++", "Python", ];
+const programmingLanguages = [ "Java", "C++", "Python", ];
 
 function Skills() {
   return (

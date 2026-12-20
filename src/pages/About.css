@@ -29,12 +29,13 @@
 }
 
 .about-photo {
-    width: 350px;
-    height: 350px;
+    width: min(100%, 330px);
+    aspect-ratio: 3 / 4;
 
     border-radius: 20px;
 
     object-fit: cover;
+    object-position: center top;
 
     box-shadow: 0 12px 24px rgba(0,0,0,.15);
 }
@@ -68,8 +69,7 @@
   }
 
   .about-photo {
-    width: 280px;
-    height: 280px;
+    width: min(100%, 280px);
   }
 
   .about-title {
@@ -99,8 +99,7 @@
   }
 
   .about-photo {
-    width: 220px;
-    height: 220px;
+    width: min(100%, 220px);
   }
 
   .about-content {

@@ -10,12 +10,12 @@ function Home() {
         <div className="hero-content">
           <p className="hero-intro">Hello, I'm</p>
 
-          <h1 className="hero-title">Hardy Chang</h1>
+          <h1 className="hero-title">張沛桓 Hardy Chang</h1>
 
-          <h2 className="hero-role">Full-Stack Engineer</h2>
+          <h2 className="hero-role">Full-Stack Developer</h2>
 
           <p className="hero-description">
-            I build clean, responsive, and user-friendly websites.
+            專注於 Web 應用系統開發，具備前端介面設計、後端資料串接及資料庫應用的基礎經驗。期望運用資訊工程專業，開發穩定、易用且符合使用者需求的系統。
           </p>
           
         </div>
@@ -24,7 +24,7 @@ function Home() {
           <img
             className="hero-image"
             src={profileImage}
-            alt="Hardy Chang"
+            alt="張沛桓 Hardy Chang"
           />
         </div>
       </div>

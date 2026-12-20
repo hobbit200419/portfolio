@@ -6,6 +6,7 @@ const baseUrl = import.meta.env.BASE_URL;
 function Projects() {
   const eduGatorImages = [
     `${baseUrl}edugator/home.png`,
+    `${baseUrl}edugator/sessions.png`,
     `${baseUrl}edugator/courses.png`,
     `${baseUrl}edugator/calendar.png`,
     `${baseUrl}edugator/inbox.png`,
@@ -95,36 +96,40 @@ function Projects() {
           </div>
         </div>
 
-        {/* ================= To Do List ================= */}
+        {/* ================= Rummy ================= */}
 
         <div className="project-card">
           <div className="project-image">
             <img
-              src={`${baseUrl}todo.png`}
-              alt="To Do List"
+              src={`${baseUrl}rummy.png`}
+              alt="Rummy"
               className="main-image"
             />
           </div>
 
           <div className="project-content">
-            <h2>To Do List</h2>
+            <h2>Rummy</h2>
 
             <p>
-              為了熟悉 React的Component跟State ，
-              我製作了一個簡單的待辦事項管理網頁。
+              這是一款線上多人對戰的金拉密紙牌遊戲，由 我和另外3個組員共同開發
+              ，支援即時連線對戰、房間配對、遊戲內聊天室與帳號登入等功能。
             </p>
 
             <p>
-              使用者可以新增、編輯及刪除待辦事項，
-              並利用 React State 即時更新畫面，
-              加深對 React 基礎開發流程的理解。
+              我在專案中負責前端介面設計與開發，主要工作內容包括：
+              設計並實作遊戲主畫面，包括牌桌佈局、玩家手牌、抽牌堆與棄牌堆的視覺呈現，讓玩家能清楚掌握牌局狀態
+              設計側邊聊天室 UI，讓玩家能在對戰過程中即時互動
+              建立房間資訊列，顯示房號、目前回合狀態與離開房間等功能
             </p>
 
             <h3>Tech Stack</h3>
 
             <div className="tech-list">
-              <span>React</span>
-              <span>Vite</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Python</span>
+              <span>MySQL</span>
             </div>
           </div>
         </div>
